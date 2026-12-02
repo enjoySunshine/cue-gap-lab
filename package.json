@@ -1,0 +1,30 @@
+{
+  "name": "cue-gap-lab",
+  "version": "2.0.0",
+  "description": "Cue gap layout",
+  "main": "index.js",
+  "type": "module",
+  "exports": "./index.js",
+  "dependencies": {
+    "flatbush": "^4.4.1"
+  },
+  "devDependencies": {
+    "eslint": "^9.31.0",
+    "eslint-config-mourner": "^4.0.2"
+  },
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node --test test/test-full.js"
+  },
+  "keywords": [
+    "algorithm",
+    "line",
+    "geometry",
+    "match",
+    "geo",
+    "difference"
+  ],
+  "license": "ISC"
+}
