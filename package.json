@@ -16,7 +16,10 @@
     "index.js"
   ],
   "scripts": {
-    "test": "node --test test/test-full.js"
+    "test": "node --test test/test-full.js test/cue-gap.test.js",
+    "test:cue-gap": "node --test test/cue-gap.test.js",
+    "cue-sheet": "node scripts/check-cue-sheet.mjs",
+    "verify": "npm test && npm run cue-sheet"
   },
   "keywords": [
     "algorithm",
